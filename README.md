@@ -1,4 +1,4 @@
-# Naruto Online ULTRA Launcher
+# Naruto Online Optimized Launcher 4.0
 
 Launcher corrigido que une o melhor dos mods **Default Plus** e **Widescreen**, com renderização nativa do Flash preservada.
 
